@@ -1,0 +1,12 @@
+{
+  "type": "ecmascript",
+  "apiversion": 1,
+  "id": "cloudetv",
+  "file": "cloudetv.js",
+  "title": "Cloude TV",
+  "version": "1.1.0",
+  "author": "Cloude TV",
+  "category": "tv",
+  "synopsis": "TV ao vivo, filmes, series, infantil e esportes",
+  "description": "Lista de canais ja embutida, com imagem e organizada por categoria."
+}
